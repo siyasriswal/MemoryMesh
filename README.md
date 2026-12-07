@@ -3,7 +3,6 @@ Conflict-aware long-term memory for AI agents
 
 MemoryMesh records what an agent knows, when the information applies, where it came from, and which decisions rely on it. When new evidence arrives, a Python rules engine proposes a decision and shows the affected memories before the user saves it.
 
-Built by Siya Sriswal for the SpectoV National Hackathon 2026 AI track · SNH-AI-03
 
 Run locally · Technology stack · Architecture · Demo walkthrough · API reference · Tests
 Problem and use case
