@@ -4,7 +4,7 @@
 
 MemoryMesh records what an agent knows, when the information applies, where it came from, and which decisions rely on it. When new evidence arrives, a Python rules engine proposes a decision and shows the affected memories before the user saves it.
 
-Built by **Siya Sriswal** for the SpectoV National Hackathon 2026 AI track · **SNH-AI-03**
+
 
 [Run locally](#run-locally) · [Technology stack](#technology-stack) · [Architecture](#architecture) · [Demo walkthrough](#demo-walkthrough) · [API reference](#api-reference) · [Tests](#tests-and-evaluation)
 
