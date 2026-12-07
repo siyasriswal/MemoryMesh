@@ -1,0 +1,3 @@
+neo4j
+qdrant-client>=1.13
+sentence-transformers

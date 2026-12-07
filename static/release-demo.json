@@ -1,0 +1,315 @@
+[
+  {
+    "entity": "R42 production server",
+    "property": "python_version",
+    "context": "production",
+    "value": "3.10",
+    "effective": "2026-11-01",
+    "until": null,
+    "source": "Inventory",
+    "excerpt": "python_version recorded as 3.10 on 2026-11-01.",
+    "kind": "observation",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [],
+    "origin": "Inventory",
+    "decision": "NEW",
+    "reason": "First observation for this subject and property.",
+    "score": 0.823,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 1,
+      "origin_names": [
+        "Inventory"
+      ],
+      "corroboration_bonus": 0.0
+    },
+    "corroborating_origins": [
+      "inventory"
+    ],
+    "parents": [],
+    "closes": [],
+    "impact_roots": [],
+    "impact": [],
+    "id": "1",
+    "recorded": "2026-11-01T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "allowed_python_range",
+    "context": "production",
+    "value": "3.10..3.12",
+    "effective": "2026-11-02",
+    "until": null,
+    "source": "Release policy",
+    "excerpt": "allowed_python_range recorded as 3.10..3.12 on 2026-11-02.",
+    "kind": "observation",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [
+      "1"
+    ],
+    "origin": "Release policy",
+    "decision": "NEW",
+    "reason": "First observation for this subject and property.",
+    "score": 0.823,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 1,
+      "origin_names": [
+        "Release policy"
+      ],
+      "corroboration_bonus": 0.0
+    },
+    "corroborating_origins": [
+      "releasepolicy"
+    ],
+    "parents": [],
+    "closes": [],
+    "impact_roots": [],
+    "impact": [],
+    "id": "2",
+    "recorded": "2026-11-02T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "compatibility",
+    "context": "production",
+    "value": "Passed",
+    "effective": "2026-11-03",
+    "until": null,
+    "source": "Initial CI",
+    "excerpt": "compatibility recorded as Passed on 2026-11-03.",
+    "kind": "observation",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [
+      "1"
+    ],
+    "origin": "Initial CI",
+    "decision": "NEW",
+    "reason": "First observation for this subject and property.",
+    "score": 0.823,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 1,
+      "origin_names": [
+        "Initial CI"
+      ],
+      "corroboration_bonus": 0.0
+    },
+    "corroborating_origins": [
+      "initialci"
+    ],
+    "parents": [],
+    "closes": [],
+    "impact_roots": [],
+    "impact": [],
+    "id": "3",
+    "recorded": "2026-11-03T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "release_approval",
+    "context": "production",
+    "value": "Approved",
+    "effective": "2026-11-04",
+    "until": null,
+    "source": "Initial release board",
+    "excerpt": "release_approval recorded as Approved on 2026-11-04.",
+    "kind": "observation",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [
+      "3",
+      "2"
+    ],
+    "origin": "Initial release board",
+    "decision": "NEW",
+    "reason": "First observation for this subject and property.",
+    "score": 0.823,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 1,
+      "origin_names": [
+        "Initial release board"
+      ],
+      "corroboration_bonus": 0.0
+    },
+    "corroborating_origins": [
+      "initialreleaseboard"
+    ],
+    "parents": [],
+    "closes": [],
+    "impact_roots": [],
+    "impact": [],
+    "id": "4",
+    "recorded": "2026-11-04T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "python_version",
+    "context": "production",
+    "value": "3.12",
+    "effective": "2026-11-20",
+    "until": null,
+    "source": "Deployment log",
+    "excerpt": "python_version recorded as 3.12 on 2026-11-20.",
+    "kind": "migration",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [],
+    "origin": "Deployment log",
+    "decision": "REPLACE",
+    "reason": "A dated completion report supersedes the earlier value.",
+    "score": 0.823,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 1,
+      "origin_names": [
+        "Deployment log"
+      ],
+      "corroboration_bonus": 0.0
+    },
+    "corroborating_origins": [
+      "deploymentlog"
+    ],
+    "parents": [
+      "1"
+    ],
+    "closes": [
+      "1"
+    ],
+    "impact_roots": [
+      "1"
+    ],
+    "impact": [
+      "2",
+      "3",
+      "4"
+    ],
+    "id": "5",
+    "recorded": "2026-11-20T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "compatibility",
+    "context": "production",
+    "value": "Passed",
+    "effective": "2026-11-21",
+    "until": null,
+    "source": "Fresh CI",
+    "excerpt": "compatibility recorded as Passed on 2026-11-21.",
+    "kind": "refinement",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [
+      "5"
+    ],
+    "origin": "Fresh CI",
+    "decision": "MODIFY",
+    "reason": "Refined details version the existing claim.",
+    "score": 0.897,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 2,
+      "origin_names": [
+        "Fresh CI",
+        "Initial CI"
+      ],
+      "corroboration_bonus": 0.075
+    },
+    "corroborating_origins": [
+      "freshci",
+      "initialci"
+    ],
+    "parents": [
+      "3"
+    ],
+    "closes": [
+      "3"
+    ],
+    "impact_roots": [
+      "3"
+    ],
+    "impact": [
+      "4"
+    ],
+    "id": "6",
+    "recorded": "2026-11-21T12:00:00Z"
+  },
+  {
+    "entity": "R42 production server",
+    "property": "release_approval",
+    "context": "production",
+    "value": "Approved",
+    "effective": "2026-11-22",
+    "until": null,
+    "source": "Renewed release board",
+    "excerpt": "release_approval recorded as Approved on 2026-11-22.",
+    "kind": "refinement",
+    "quality": "direct",
+    "multiple": false,
+    "copied_from": null,
+    "confirms": null,
+    "depends_on": [
+      "6",
+      "2"
+    ],
+    "origin": "Renewed release board",
+    "decision": "MODIFY",
+    "reason": "Refined details version the existing claim.",
+    "score": 0.897,
+    "trust": 0.667,
+    "score_details": {
+      "quality": "direct",
+      "source_trust": 0.667,
+      "independent_origins": 2,
+      "origin_names": [
+        "Initial release board",
+        "Renewed release board"
+      ],
+      "corroboration_bonus": 0.075
+    },
+    "corroborating_origins": [
+      "initialreleaseboard",
+      "renewedreleaseboard"
+    ],
+    "parents": [
+      "4"
+    ],
+    "closes": [
+      "4"
+    ],
+    "impact_roots": [
+      "4"
+    ],
+    "impact": [],
+    "id": "7",
+    "recorded": "2026-11-22T12:00:00Z"
+  }
+]

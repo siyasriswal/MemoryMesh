@@ -1,0 +1,22 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_PASSWORD:?set MYSQL_PASSWORD}
+      MYSQL_DATABASE: memorymesh
+    ports: ["127.0.0.1:3306:3306"]
+    volumes: [mysql-data:/var/lib/mysql]
+  qdrant:
+    image: qdrant/qdrant
+    ports: ["127.0.0.1:6333:6333"]
+    volumes: [vectors:/qdrant/storage]
+  neo4j:
+    image: neo4j:5
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:?set NEO4J_PASSWORD}
+    ports: ["127.0.0.1:7687:7687","127.0.0.1:7474:7474"]
+    volumes: [graph:/data]
+volumes:
+  mysql-data:
+  vectors:
+  graph:

@@ -1,0 +1,12 @@
+streamlit
+fastapi
+uvicorn
+sqlalchemy
+pymysql[rsa]
+langgraph
+langchain-groq
+dateparser
+pydantic>=2
+requests
+graphviz
+pytest
